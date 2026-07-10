@@ -1,8 +1,8 @@
 using UnrealBuildTool;
 
-public class CafeAgent : ModuleRules
+public class JunAgent : ModuleRules
 {
-	public CafeAgent(ReadOnlyTargetRules Target) : base(Target)
+	public JunAgent(ReadOnlyTargetRules Target) : base(Target)
 	{
 		PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 

@@ -22,7 +22,7 @@
 	],
 	"Modules": [
 		{
-			"Name": "CafeAgent",
+			"Name": "JunAgent",
 			"Type": "Runtime",
 			"LoadingPhase": "Default"
 		}

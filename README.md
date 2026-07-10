@@ -64,8 +64,8 @@ The **SoftUEBridge** plugin is a lightweight C++ `UGameInstanceSubsystem` that s
 
 ```
 UE_MCP/
-├── Project/                          # UE 5.7 game project (CafeAgent)
-│   ├── CafeAgent.uproject            # Project descriptor with SoftUEBridge enabled
+├── Project/                          # UE 5.7 game project (JunAgent)
+│   ├── JunAgent.uproject            # Project descriptor with SoftUEBridge enabled
 │   ├── Config/                       # Engine, Game, Input configs
 │   ├── Content/                      # UE assets (characters, animations, maps)
 │   └── Plugins/SoftUEBridge/         # C++ bridge plugin (HTTP/JSON-RPC server)

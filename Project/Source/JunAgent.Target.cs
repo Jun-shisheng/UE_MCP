@@ -1,13 +1,13 @@
 using UnrealBuildTool;
 using System.Collections.Generic;
 
-public class CafeAgentEditorTarget : TargetRules
+public class JunAgentTarget : TargetRules
 {
-	public CafeAgentEditorTarget(TargetInfo Target) : base(Target)
+	public JunAgentTarget(TargetInfo Target) : base(Target)
 	{
-		Type = TargetType.Editor;
+		Type = TargetType.Game;
 		DefaultBuildSettings = BuildSettingsVersion.V6;
 		IncludeOrderVersion = EngineIncludeOrderVersion.Unreal5_7;
-		ExtraModuleNames.Add("CafeAgent");
+		ExtraModuleNames.Add("JunAgent");
 	}
 }

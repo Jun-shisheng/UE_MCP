@@ -58,7 +58,7 @@ pytest -v tests/test_client.py     # Specific module
 
 | Path | Purpose |
 |------|---------|
-| `Project/` | UE 5.7 game project (CafeAgent) with SoftUEBridge plugin |
+| `Project/` | UE 5.7 game project (JunAgent) with SoftUEBridge plugin |
 | `Tool/` | Python CLI and MCP server (soft-ue-cli) |
 
 The UE project is a standalone Unreal Engine 5.7 project. The Python tool communicates with it via HTTP when the editor is running, or operates on local files when it is not.
