@@ -1,0 +1,45 @@
+# Unreal Engine
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+Build/
+
+# UE generated
+*.target
+*.autosave
+*.VC.db
+*.opensdf
+*.sdf
+*.sln
+*.code-workspace
+ipch/
+__ExternalActors__/
+__ExternalObjects__/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.venv/
+.pytest_cache/
+.coverage
+*.so
+*.dylib
+
+# Editor / IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS junk
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Claude
+.claude/
+CLAUDE.md
