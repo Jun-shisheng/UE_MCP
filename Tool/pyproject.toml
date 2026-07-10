@@ -22,8 +22,8 @@ dependencies = [
 soft-ue-cli = "soft_ue_cli.__main__:main"
 
 [project.urls]
-Homepage = "https://github.com/softdaddy-o/soft-ue-cli"
-Repository = "https://github.com/softdaddy-o/soft-ue-cli"
+Homepage = "https://github.com/Jun-shisheng/UE_MCP"
+Repository = "https://github.com/Jun-shisheng/UE_MCP"
 
 [project.optional-dependencies]
 mcp = ["mcp>=1.2"]
